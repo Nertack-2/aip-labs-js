@@ -34,9 +34,9 @@ a = 2;
 b = 10;
 alert(a ** b);
 
-let str = 'Timur';
+let str = 'Aleksey';
 alert(str);
-let str1 = 'Aliev';
+let str1 = 'Sultanov';
 alert(str1);
 
 
